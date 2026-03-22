@@ -1,0 +1,68 @@
+1. What happens if we use very different topics?
+
+If we use very different topics, the distinction between classes becomes much clearer. The vocabulary, context, and word usage patterns will differ significantly, making it easier for the model to identify unique features for each class. As a result, classification accuracy is likely to improve because there is less overlap between feature distributions.
+
+2. What if we use text from another source than Wikipedia?
+
+Using text from different sources (such as news articles, blogs, or social media) can introduce variations in writing style, vocabulary, and structure. This may affect model performance in the following ways:
+
+The model may perform worse if it was trained only on Wikipedia due to domain differences
+Informal or noisy text (e.g., social media) may reduce accuracy
+More diverse data can improve generalization if the model is trained on mixed sources
+
+Thus, consistency of data source and domain plays an important role in model performance.
+
+3. How can we use and visualize trigrams and higher n-grams?
+
+Trigrams and higher n-grams capture more contextual information than unigrams and bigrams. They can be used and visualized as follows:
+
+Usage:
+Generate n-grams (e.g., trigrams) from text
+Count their frequencies using dictionaries or vectorizers
+Use them as features for classification models
+Visualization:
+Bar plots of most frequent n-grams
+Word clouds for common phrases
+Frequency histograms
+Heatmaps for co-occurrence patterns
+
+However, higher n-grams increase feature dimensionality and sparsity, so they should be used carefully to avoid overfitting.
+1. Which is the best combination of features?
+
+The best combination of features is the one that provides maximum separation between different classes while minimizing overlap. In practice, this can be identified by experimenting with different feature sets and evaluating their performance using validation accuracy or other metrics. Features that capture meaningful patterns and are less redundant tend to perform better.
+
+2. How would you test or visualize four or more features?
+
+Visualizing more than three features directly is not straightforward. However, the following approaches can be used:
+
+->Pairwise scatter plots (pair plots) to observe relationships between feature pairs
+->Dimensionality reduction techniques such as Principal Component Analysis (PCA)
+->t-SNE or UMAP for non-linear visualization
+->Feature importance analysis using models
+
+These methods help in understanding how multiple features contribute to class separation.
+
+3. Can you come up with your own features?
+
+Yes, it is possible to design custom features based on domain knowledge. For example:
+
+->Counting the number of positive values
+->Calculating cumulative sums or averages
+->Extracting patterns such as edges or transitions
+->Ratios or differences between existing features
+
+Creating meaningful features can significantly improve model performance.
+
+4. Will these features work for different classes other than 0 and 1?
+
+The effectiveness of features depends on how well they capture distinguishing characteristics of the classes. Features designed for binary classification (0 and 1) may not directly generalize to other classes unless they represent more general patterns. Therefore, features should ideally be designed to capture broader properties that apply across multiple classes.
+
+5. What will happen if we take more than two classes at a time?
+
+When dealing with more than two classes (multi-class classification), the problem becomes more complex. The model must learn to distinguish between multiple categories instead of just two. This can lead to:
+
+Increased overlap between classes
+Reduced accuracy if features are not sufficiently discriminative
+Need for more robust features and better models
+
+However, with well-designed features and sufficient data, multi-class classification can still achieve good performance.
